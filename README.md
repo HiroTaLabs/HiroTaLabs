@@ -131,24 +131,21 @@ A portfolio site for HiroTaLabs to showcase projects and experiments.
 
 ---
 
-## 🧠 Philosophy
 
-> **Technology is not only about code — it is about structure, logic, and the way systems interact with human needs.**
-
-HiroTaLabs represents a continuous journey of **building, learning, experimenting, and evolving** through practical engineering and creative thinking.
-
+## 🧠 Beyond Code
+ 
+I enjoy philosophy and books, and I'm drawn to math, physics, and electronics. Long term, I want to build systems that connect software with the physical world.
+ 
 ---
-
-## 📫 Contact & Vision
-
+ 
+## 📫 Contact
+ 
 📧 **Email:** [hirotalabs@gmail.com](mailto:hirotalabs@gmail.com)
-
-🎯 **Vision:** Build production-level systems, become stronger in backend and system architecture, and evolve **HiroTaLabs** into a recognizable developer brand.
-
+ 
 ---
-
+ 
 <div align="center">
-
+ 
 ### BUILD · EXPLORE · EVOLVE
 
 </div>
