@@ -80,22 +80,31 @@ Used in real projects, still growing.
 
 ---
 
-## 💻 What I'm Building
 
-### 🚧 Full-Stack Web Application
-
-A decoupled web system built around:
-
-- Django REST API
-- React + Vite frontend
-- Product and content management
-- User flows and authentication
-- Administrative structures
-- Relational database architecture
-
-### 🌐 Personal Portfolio
-
-A personal portfolio and digital home for **HiroTaLabs**, designed to showcase projects, experiments, and technical growth.
+## 💻 Projects
+ 
+### 🌦️ [weather-project](https://github.com/HiroTaLabs/weather-project)
+ 
+A weather backend built with Django and DRF that acts as a proxy to an external weather API.
+ 
+- Normalized, frontend-friendly responses
+- Redis caching and request throttling
+- JWT authentication, favorite cities, and Celery-based weather alerts
+- OpenAPI docs (Swagger UI), Docker Compose setup, and tests
+ 
+### 🛒 E-commerce platform (private repository)
+ 
+A full online shop with a Django REST backend and a React + Vite frontend: products, cart, orders, discounts, JWT + mobile OTP authentication, online payments, S3-compatible file storage, Docker-based deployment, and extensive documentation (architecture, API, security, backup, testing).
+ 
+The code is private. I'm happy to walk through it or share access on request.
+ 
+### 📜 [Project Chronicle](https://github.com/HiroTaLabs/React-add-project)
+ 
+A small front-end practice project built with React, TypeScript, Vite, and Tailwind CSS. It's intentionally simple (no backend) and focuses on components, state, forms, and UI styling.
+ 
+### 🌐 Personal portfolio
+ 
+A portfolio site for HiroTaLabs to showcase projects and experiments.
 
 ---
 
